@@ -1,0 +1,26 @@
+# 100% open source, all local. No OpenAI / Anthropic / Pinecone / Cohere / LangSmith.
+
+# LLM client (talks to the local Ollama server)
+ollama==0.6.5
+
+# Embeddings + reranker (BAAI bge models on ONNX runtime, no PyTorch needed)
+fastembed==0.9.1
+tokenizers==0.23.3
+
+# Vector database
+chromadb==1.5.9
+bcrypt==4.3.0  # pinned: newer bcrypt has no prebuilt wheel for Intel Macs and fails to compile
+
+# Document loaders
+pypdf==7.3.1
+python-pptx==1.0.2
+python-docx==1.2.0
+
+# API + UI
+fastapi==0.167.0
+uvicorn==0.56.0
+streamlit==1.68.0
+
+# Tests
+pytest==9.2.0
+httpx==0.29.0

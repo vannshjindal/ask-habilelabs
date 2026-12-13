@@ -1,0 +1,32 @@
+[
+  {
+    "project_id": "HL-001",
+    "name": "Digital Lending Platform",
+    "client": "NBFC X",
+    "aliases": ["NBFC X lending platform"],
+    "industry": "Financial services (NBFC)",
+    "status": "Live, in maintenance",
+    "start_date": "2024-01-15",
+    "end_date": "2024-07-31",
+    "duration": "6.5 months",
+    "team_size": 7,
+    "tech_stack": ["React Native", "Node.js", "PostgreSQL", "AWS"],
+    "key_outcome": "Loan approval time cut from 12 days to 36 hours",
+    "_note": "SAMPLE record - replace with real project data"
+  },
+  {
+    "project_id": "HL-002",
+    "name": "Inventory Forecasting",
+    "client": "RetailCo",
+    "aliases": [],
+    "industry": "Retail",
+    "status": "Completed",
+    "start_date": "2024-09-01",
+    "end_date": "2024-12-20",
+    "duration": "3.5 months",
+    "team_size": 4,
+    "tech_stack": ["Python", "LightGBM", "FastAPI", "Metabase"],
+    "key_outcome": "Stock-outs on top sellers down 30%",
+    "_note": "SAMPLE record - replace with real project data"
+  }
+]
